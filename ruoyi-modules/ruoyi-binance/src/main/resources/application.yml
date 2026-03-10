@@ -1,0 +1,14 @@
+server:
+  port: 8089
+
+spring:
+  application:
+    name: ruoyi-binance
+
+# Binance API 配置
+ruoyi:
+  binance:
+    api-key: ${BINANCE_API_KEY:}
+    secret-key: ${BINANCE_SECRET_KEY:}
+    base-url: https://testnet.binancefuture.com
+    ws-base-url: wss://stream.binancefuture.com/ws
