@@ -10,7 +10,7 @@
 
     <name>RuoYi-Vue-Plus</name>
     <url>https://gitee.com/dromara/RuoYi-Vue-Plus</url>
-    <description>Dromara RuoYi-Vue-Plus多租户管理系统</description>
+    <description>Dromara RuoYi-Vue-Plus多租户管理系�?/description>
 
     <properties>
         <revision>5.5.3</revision>
@@ -37,7 +37,7 @@
         <lombok.version>1.18.42</lombok.version>
         <bouncycastle.version>1.80</bouncycastle.version>
         <justauth.version>1.16.7</justauth.version>
-        <!-- 离线IP地址定位库 -->
+        <!-- 离线IP地址定位�?-->
         <ip2region.version>3.3.2</ip2region.version>
         <!-- OSS 配置 -->
         <aws.sdk.version>2.28.22</aws.sdk.version>
@@ -47,7 +47,7 @@
         <fastjson.version>1.2.83</fastjson.version>
         <!-- 面向运行时的D-ORM依赖 -->
         <anyline.version>8.7.3-20251210</anyline.version>
-        <!-- 工作流配置 -->
+        <!-- 工作流配�?-->
         <warm-flow.version>1.8.4</warm-flow.version>
 
         <!-- 插件版本 -->
@@ -100,7 +100,7 @@
     <dependencyManagement>
         <dependencies>
 
-            <!-- SpringBoot的依赖配置-->
+            <!-- SpringBoot的依赖配�?->
             <dependency>
                 <groupId>org.springframework.boot</groupId>
                 <artifactId>spring-boot-dependencies</artifactId>
@@ -109,7 +109,7 @@
                 <scope>import</scope>
             </dependency>
 
-            <!-- hutool 的依赖配置-->
+            <!-- hutool 的依赖配�?->
             <dependency>
                 <groupId>cn.hutool</groupId>
                 <artifactId>hutool-bom</artifactId>
@@ -118,7 +118,7 @@
                 <scope>import</scope>
             </dependency>
 
-            <!-- common 的依赖配置-->
+            <!-- common 的依赖配�?->
             <dependency>
                 <groupId>org.dromara</groupId>
                 <artifactId>ruoyi-common-bom</artifactId>
@@ -226,13 +226,13 @@
                 <artifactId>s3</artifactId>
                 <version>${aws.sdk.version}</version>
             </dependency>
-            <!-- 客户端的性能增强传输管理器 -->
+            <!-- 客户端的性能增强传输管理�?-->
             <dependency>
                 <groupId>software.amazon.awssdk</groupId>
                 <artifactId>s3-transfer-manager</artifactId>
                 <version>${aws.sdk.version}</version>
             </dependency>
-            <!-- 适用于 Netty 的客户端 -->
+            <!-- 适用�?Netty 的客户端 -->
             <dependency>
                 <groupId>software.amazon.awssdk</groupId>
                 <artifactId>netty-nio-client</artifactId>
@@ -281,7 +281,7 @@
                 <version>${snailjob.version}</version>
             </dependency>
 
-            <!-- 加密包引入 -->
+            <!-- 加密包引�?-->
             <dependency>
                 <groupId>org.bouncycastle</groupId>
                 <artifactId>bcprov-jdk15to18</artifactId>
@@ -294,7 +294,7 @@
                 <version>${mapstruct-plus.version}</version>
             </dependency>
 
-            <!-- Warm-Flow国产工作流引擎, 在线文档：http://warm-flow.cn/ -->
+            <!-- Warm-Flow国产工作流引�? 在线文档：http://warm-flow.cn/ -->
             <dependency>
                 <groupId>org.dromara.warm</groupId>
                 <artifactId>warm-flow-mybatis-plus-sb3-starter</artifactId>
@@ -306,14 +306,14 @@
                 <version>${warm-flow.version}</version>
             </dependency>
 
-            <!-- JustAuth 的依赖配置-->
+            <!-- JustAuth 的依赖配�?->
             <dependency>
                 <groupId>me.zhyd.oauth</groupId>
                 <artifactId>JustAuth</artifactId>
                 <version>${justauth.version}</version>
             </dependency>
 
-            <!-- 离线IP地址定位库 ip2region -->
+            <!-- 离线IP地址定位�?ip2region -->
             <dependency>
                 <groupId>org.lionsoul</groupId>
                 <artifactId>ip2region</artifactId>
@@ -350,7 +350,7 @@
                 <version>${revision}</version>
             </dependency>
 
-            <!--  工作流模块  -->
+            <!--  工作流模�? -->
             <dependency>
                 <groupId>org.dromara</groupId>
                 <artifactId>ruoyi-workflow</artifactId>
@@ -360,7 +360,7 @@
         </dependencies>
     </dependencyManagement>
 
-    <modules>
+    <modules>\n    <module>ruoyi-binance</module>
         <module>ruoyi-admin</module>
         <module>ruoyi-common</module>
         <module>ruoyi-extend</module>
@@ -423,7 +423,7 @@
                     <excludedGroups>exclude</excludedGroups>
                 </configuration>
             </plugin>
-            <!-- 统一版本号管理 -->
+            <!-- 统一版本号管�?-->
             <plugin>
                 <groupId>org.codehaus.mojo</groupId>
                 <artifactId>flatten-maven-plugin</artifactId>
@@ -458,13 +458,13 @@
             </resource>
             <resource>
                 <directory>src/main/resources</directory>
-                <!-- 引入所有 匹配文件进行过滤 -->
+                <!-- 引入所�?匹配文件进行过滤 -->
                 <includes>
                     <include>application*</include>
                     <include>bootstrap*</include>
                     <include>banner*</include>
                 </includes>
-                <!-- 启用过滤 即该资源中的变量将会被过滤器中的值替换 -->
+                <!-- 启用过滤 即该资源中的变量将会被过滤器中的值替�?-->
                 <filtering>true</filtering>
             </resource>
         </resources>
